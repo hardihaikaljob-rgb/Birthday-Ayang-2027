@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><style>body{margin:0}</style>
+<title>Happy Birthday Ayang</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;700&display=swap">
+<style>
+/* Layout: four full pages in one centered column; single pink-brown-white look */
+:root{--pink:#f48fb1;--blush:#ffe3ec;--rose:#c2416c;--brown:#5d3a2e;--cocoa:#8b5e4b;--white:#fff;
+--serif:'Playfair Display',Georgia,serif;--sans:'Nunito',system-ui,sans-serif}
+html,body{min-height:100%}
+body{background:radial-gradient(circle at 50% 0,var(--white),var(--blush) 70%);background-color:var(--blush);color:var(--brown);font:16px/1.7 var(--sans);overflow-x:hidden}
+body,button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M16 28C7 21 3 16 3 11a6.500 6.500 0 0 1 13-2 6.500 6.500 0 0 1 13 2c0 5-4 10-13 17z' fill='%23f06292' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") 16 16,auto}
+main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{max-width:640px;margin:auto;min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:20px;padding-block:32px;animation:in .8s ease}
+@keyframes in{from{opacity:.2;transform:translateY(18px)}}
+h1,h2{font-family:var(--serif);margin:0;line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(2rem,8vw,3.4rem)}h1 span{display:block;color:var(--rose)}
+h2{font-size:clamp(1.7rem,6vw,2.5rem)}
+.sub{font:italic 500 1.2rem/1.6 var(--serif);color:var(--cocoa);max-width:30ch;margin:0}
+button{font:700 1rem var(--sans);border:0;border-radius:99px;padding:14px 28px;background:var(--brown);color:var(--white);box-shadow:0 5px 0 var(--pink)}
+button:hover{transform:translateY(-2px)}button:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
+button.light{background:var(--white);color:var(--brown)}
+button.back{align-self:flex-start;font-size:.8rem;padding:6px 14px;box-shadow:0 3px 0 var(--pink)}
+.beat{font-size:4rem;animation:beat 1.4s infinite}@keyframes beat{15%{transform:scale(1.18)}30%{transform:scale(1)}}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;scrollbar-width:none}
+figure{flex:0 0 100%;min-width:0;scroll-snap-align:center;margin:0;display:flex;justify-content:center}
+.polaroid{background:var(--white);padding:14px 14px 8px;border-radius:6px;width:min(340px,88%);box-shadow:0 8px 20px #5d3a2e26;margin:8px 0 22px;transform:rotate(-1.5deg)}
+figure:nth-child(even) .polaroid{transform:rotate(1.5deg)}
+.ph{aspect-ratio:4/5;display:grid;place-content:center;background:repeating-linear-gradient(45deg,var(--blush) 0 14px,#ffd3e0 14px 28px);font-weight:700;color:var(--cocoa);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}.ph:has(img){display:block}
+figcaption{font:italic 500 1.05rem var(--serif);padding:10px 0}
+.nav{display:flex;align-items:center;gap:20px;font-variant-numeric:tabular-nums}.nav button{padding:8px 18px}
+#cake{position:relative;width:min(340px,100%);height:340px;touch-action:none;user-select:none}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:18px 18px 10px 10px}
+.top{width:76%;height:90px;bottom:108px;background:var(--pink)}.bot{width:96%;height:105px;bottom:12px;background:var(--cocoa)}
+.tier::before{content:"";position:absolute;inset:0 0 auto;height:34px;border-radius:18px;background:radial-gradient(circle at 12px 22px,var(--white) 12px,transparent 13px) 0 0/28px 34px,linear-gradient(var(--white) 22px,transparent 0)}
+.plate{position:absolute;bottom:0;width:100%;height:14px;border-radius:50%;background:var(--white);box-shadow:0 4px 8px #5d3a2e33}
+.candles{position:absolute;bottom:196px;left:17%;right:17%;display:flex;justify-content:space-between}
+.candle{width:12px;height:62px;border-radius:4px;background:repeating-linear-gradient(-45deg,var(--white) 0 6px,var(--rose) 6px 11px);position:relative}
+.flame{position:absolute;bottom:66px;left:-3px;width:18px;height:28px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 70%,#fff6a8,#ffb300 55%,#ff6f3c);box-shadow:0 0 18px 6px #ffc10788;animation:flick .25s infinite alternate}
+@keyframes flick{to{transform:scale(.88,1.1) rotate(4deg)}}
+.out .flame{animation:none;box-shadow:none;background:#8b5e4b66;opacity:0;transition:1s;transform:translateY(-30px) scale(.4)}
+.big{width:min(440px,100%)}.big .ph{aspect-ratio:1}
+.letter{background:var(--white);border-radius:20px;padding:24px;box-shadow:0 8px 24px #5d3a2e1f}.letter p{margin:0 0 14px}
+.ask{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+#music{position:fixed;z-index:10;top:calc(env(safe-area-inset-top,0px) + 12px);right:calc(env(safe-area-inset-right,0px) + 12px);display:flex;gap:8px}
+#music button{font-size:.8rem;padding:6px 12px;box-shadow:0 3px 0 var(--pink)}
+#music button[aria-pressed=true]{background:var(--brown);color:var(--white)}
+main{padding-top:40px}
+.ph:has(img){aspect-ratio:auto}.ph img{display:block;height:auto}
+.big .ph:has(img){aspect-ratio:auto}
+#track{align-items:center}
+.ph img{max-height:68vh;object-fit:contain}
+.ph:has(img){background:var(--white)}
+.polaroid{box-sizing:border-box}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+[hidden]{display:none!important}
+#bloom{position:fixed;inset:0;z-index:8;display:grid;place-items:center;overflow:hidden;animation:fade 2.8s forwards}
+#bloom svg{width:240vmax;height:240vmax;position:absolute;animation:open 2s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes open{from{transform:scale(0) rotate(-70deg)}to{transform:scale(1) rotate(0)}}
+@keyframes fade{0%,72%{opacity:1}100%{opacity:0}}
+#no{transition:left .18s,top .18s}#no.run{position:fixed;z-index:6;margin:0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head><body>
+<div id="music"><button class="light" id="play" aria-label="Play music" aria-pressed="false">▶ Play</button><button class="light" id="pause" aria-label="Pause music" aria-pressed="true">❚❚ Pause</button></div>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<main>
+<section id="p1">
+ <div class="beat">🎀</div>
+ <h1>Happy birthday Ayang 🩷<span>Siti Solehah 🩷</span></h1>
+ <p class="sub">To my dear Solehah, you're the sweetest woman I've ever met and you're my home.</p>
+ <button data-go="p2">Click to enter our world</button>
+</section>
+<section id="p2" hidden>
+ <h2>Our beautiful moment together</h2>
+ <div class="track" id="track" tabindex="0" aria-label="Photo slideshow"></div>
+ <div class="nav"><button class="light" id="prev" aria-label="Previous photo">‹</button><span id="count">1 / 10</span><button class="light" id="next" aria-label="Next photo">›</button></div>
+ <button data-go="p3">Click for surprise 🎁</button>
+ <button class="light back" data-go="p1">‹ Back</button>
+</section>
+<section id="p3" hidden>
+ <h2 id="wishT">Make a wish, Ayang 🎂</h2>
+ <p class="sub" id="hint">Swipe across the candles to blow them out.</p>
+ <div id="cake"><div class="plate"></div><div class="tier bot"></div><div class="tier top"></div><div class="candles" id="candles"></div></div>
+ <button class="light" id="blow">Blow them all 🌬️</button>
+ <button class="light back" data-go="p2">‹ Back</button>
+</section>
+<section id="p4" hidden>
+ <div class="polaroid big"><div class="ph" id="us">📷 Our photo</div><figcaption>You &amp; me 🩷</figcaption></div>
+ <h2>Thank You for the Memories</h2>
+ <div class="letter">
+  <p style="text-align:justify;hyphens:none;margin:0" lang="en">Every laugh, every chat, and every moment we've shared has been truly special. 💫 I'm so grateful for the bond we have, and for the positivity you always bring into my life. On your birthday, I just wish for endless happiness, love, and success to come your way 🩷. You deserve all the joy in the world, keep shining and spreading your positive energy. ✨ May our stories keep until we grow old together ✨🩷</p>
+ </div>
+ <button id="one">One more question… 💌</button>
+ <button class="light back" data-go="p3">‹ Back</button>
+</section>
+<section id="p5" hidden>
+ <div class="beat">🌸</div>
+ <h2 id="q">Siti Solehah, will you be my girlfriend? 🌷</h2>
+ <p class="sub" id="reply" aria-live="polite"></p>
+ <div class="ask" id="ask"><button id="yes">Yes, I will 🩷</button><button class="light" id="no">No</button></div>
+ <button class="light back" data-go="p4">‹ Back</button>
+</section>
+</main>
+<div id="bloom" aria-hidden="true" hidden></div>
+<canvas id="fx"></canvas>
+<script>
+// ADD PHOTOS HERE: put an image address or data URI in src, and edit each caption.
+const photos=["The day we first met", "Our first chat", "That smile I love", "Our food date", "Badminton Together 🏸", "My favourite view: you", "A little adventure", "Silly faces", "A day I'll never forget", "And many more to come"].map((c,i)=>({src:"p"+(i+1)+".jpg",caption:c+" 🩷"}));
+const ourPhoto="us.jpg";
+const $=i=>document.getElementById(i);
+const img=(el,src,alt)=>{if(src){const m=new Image();m.src=src;m.alt=alt;el.replaceChildren(m)}};
+photos.forEach((p,i)=>{const f=document.createElement('figure');f.innerHTML='<div class="polaroid"><div class="ph">📷 Photo '+(i+1)+'</div><figcaption></figcaption></div>';f.querySelector('figcaption').textContent=p.caption;img(f.querySelector('.ph'),p.src,p.caption);$('track').append(f)});
+img($('us'),ourPhoto,"The two of us");
+const t=$('track'),at=()=>Math.round(t.scrollLeft/(t.clientWidth||1));
+const slide=d=>t.scrollTo({left:Math.max(0,Math.min(9,at()+d))*t.clientWidth,behavior:'smooth'});
+$('prev').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
+t.onscroll=()=>$('count').textContent=(at()+1)+' / 10';
+t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();slide(e.key==='ArrowRight'?1:-1)}};
+const song=$('song'),mark=on=>{$('play').setAttribute('aria-pressed',on);$('pause').setAttribute('aria-pressed',!on)};
+const start=()=>song.play().catch(()=>{});
+$('play').onclick=start;$('pause').onclick=()=>song.pause();
+song.onplay=()=>mark(true);song.onpause=()=>mark(false);
+// the song also starts when she taps into page 2
+document.querySelector('#p1 [data-go]').addEventListener('click',start);
+let timers=[];
+function go(id){timers.forEach(clearTimeout);timers=[];if(id==='p3')relight();resetAsk();document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id);scrollTo(0,0)}
+function relight(){done=false;last=null;candles.forEach(c=>c.classList.remove('out'));$('wishT').textContent='Make a wish, Ayang 🎂';$('hint').textContent='Swipe across the candles to blow them out.';$('blow').hidden=false}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+for(let i=0;i<7;i++){const c=document.createElement('div');c.className='candle';c.innerHTML='<div class="flame"></div>';$('candles').append(c)}
+const candles=[...document.querySelectorAll('.candle')];let done=false,last=null;
+function out(c){if(done||c.classList.contains('out'))return;c.classList.add('out');
+ if(candles.every(x=>x.classList.contains('out'))){done=true;$('wishT').textContent='Yay! Your wish is on its way ✨';$('hint').textContent='';$('blow').hidden=true;
+ timers.push(setTimeout(()=>fireworks(4200),600),setTimeout(()=>go('p4'),3200))}}
+// a swipe is checked along the whole path so fast fingers don't skip candles
+function swipe(e){const a=last||[e.clientX,e.clientY],b=[e.clientX,e.clientY];last=b;
+ for(let s=0;s<=12;s++){const x=a[0]+(b[0]-a[0])*s/12,y=a[1]+(b[1]-a[1])*s/12;
+ candles.forEach(c=>{const r=c.firstChild.getBoundingClientRect();if(x>r.left-8&&x<r.right+8&&y>r.top-14&&y<r.bottom+14)out(c)})}}
+$('cake').onpointerdown=e=>{last=null;swipe(e)};$('cake').onpointermove=swipe;
+$('cake').onpointerleave=$('cake').onpointerup=()=>last=null;
+$('blow').onclick=()=>candles.forEach((c,i)=>timers.push(setTimeout(()=>out(c),i*160)));
+const cv=$('fx'),g=cv.getContext('2d');let parts=[],end=0,run=false,next=0;
+function fireworks(ms){cv.width=innerWidth;cv.height=innerHeight;end=performance.now()+ms;if(!run){run=true;requestAnimationFrame(tick)}}
+function tick(n){g.clearRect(0,0,cv.width,cv.height);
+ if(n<end&&n>next){next=n+230;const x=cv.width*(.1+Math.random()*.8),y=cv.height*(.1+Math.random()*.5),col=['#f06292','#c2416c','#8b5e4b','#ffb300','#ff8fab'][Math.random()*5|0];
+  for(let i=0;i<46;i++){const a=i/46*6.283,v=1.5+Math.random()*3.5;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,col,h:i%6===0})}}
+ parts=parts.filter(p=>(p.l-=.014)>0);
+ for(const p of parts){p.x+=p.vx;p.y+=p.vy;p.vy+=.045;p.vx*=.98;g.globalAlpha=p.l;g.fillStyle=p.col;
+  if(p.h){g.font='18px serif';g.fillText('♥',p.x,p.y)}else{g.beginPath();g.arc(p.x,p.y,3,0,7);g.fill()}}
+ if(n<end||parts.length)requestAnimationFrame(tick);else run=false}
+// peony: rings of ruffled petals, large and pale outside, small and deep inside
+(function(){const cols=['#ffd9e6','#ffc4d8','#fbadc8','#f48fb1','#ee7aa3','#e36592','#d65282'];let h='';
+ cols.forEach((c,k)=>{const R=98-k*12.5,n=11-(k>>1);for(let i=0;i<n;i++){const w=R*.48;
+ h+='<path transform="rotate('+(i*360/n+k*23)+')" fill="'+c+'" stroke="#fff" stroke-width=".7" d="M0 0C'+(-w)+' '+(-R*.35)+' '+(-w*1.15)+' '+(-R*.95)+' '+(-w*.4)+' '+(-R)+'Q'+(-w*.2)+' '+(-R*.86)+' 0 '+(-R*.96)+'Q'+(w*.25)+' '+(-R*1.08)+' '+(w*.45)+' '+(-R*.96)+'C'+(w*1.15)+' '+(-R*.9)+' '+w+' '+(-R*.35)+' 0 0Z"/>'}});
+ for(let i=0;i<14;i++){const a=i*2.4,d=2+i%4*1.6;h+='<circle cx="'+Math.cos(a)*d+'" cy="'+Math.sin(a)*d+'" r="1.1" fill="#ffca45"/>'}
+ $('bloom').innerHTML='<svg viewBox="-100 -100 200 200">'+h+'</svg>'})();
+$('one').onclick=()=>{const o=$('bloom');if(!o.hidden)return;o.hidden=false;
+ setTimeout(()=>go('p5'),1900);setTimeout(()=>o.hidden=true,2850)};
+const no=$('no');
+function dodge(){const w=no.offsetWidth,h=no.offsetHeight,y=$('yes').getBoundingClientRect(),o=no.getBoundingClientRect();
+ if(!no.classList.contains('run')){no.classList.add('run');no.style.left=o.left+'px';no.style.top=o.top+'px';document.body.append(no);no.offsetWidth}
+ let x,t,k=0;do{x=20+Math.random()*(innerWidth-w-40);t=60+Math.random()*(innerHeight-h-120)}
+ while(++k<60&&(Math.hypot(x-o.left,t-o.top)<120||(x<y.right+12&&x+w>y.left-12&&t<y.bottom+12&&t+h>y.top-12)));
+ no.style.left=x+'px';no.style.top=t+'px';$('reply').textContent="Oops, too slow 🙈"}
+addEventListener('pointermove',e=>{if($('p5').hidden||$('ask').hidden)return;const r=no.getBoundingClientRect();
+ if(Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2)<r.width/2+45)dodge()});
+no.onpointerenter=dodge;no.onpointerdown=e=>{e.preventDefault();dodge()};no.onclick=e=>{e.preventDefault();dodge()};
+function resetAsk(){no.classList.remove('run');no.style.left=no.style.top='';no.hidden=false;$('ask').append(no);$('ask').hidden=false;$('reply').textContent='';$('q').textContent='Siti Solehah, will you be my girlfriend? 🌷'}
+$('yes').onclick=()=>{$('q').textContent="She said yes! 🥰";$('reply').textContent="Happy birthday, my girlfriend. You're my home. 🩷";$('ask').hidden=true;no.hidden=true;fireworks(6000)};
+</script>
+</body></html>
